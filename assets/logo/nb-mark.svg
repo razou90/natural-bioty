@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 132" fill="none" role="img" aria-label="Natural Bioty">
+  <text x="18" y="92" font-family="Cormorant Garamond, Times New Roman, serif" font-size="92" font-weight="600" fill="#3A2418" letter-spacing="-4">N</text>
+  <text x="78" y="92" font-family="Cormorant Garamond, Times New Roman, serif" font-size="92" font-weight="600" fill="#3A2418">B</text>
+  <path d="M86 78c8-16 10-30 8-44" stroke="#6B4A32" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M86 62c-8-2-14-8-16-16 8 1 14 6 16 16Z" fill="#6B4A32"/>
+  <path d="M88 50c8-3 13-9 14-17-8 2-13 8-14 17Z" fill="#8A6244"/>
+  <path d="M87 70c-7 1-13-2-16-8 7-1 13 2 16 8Z" fill="#8A6244"/>
+</svg>

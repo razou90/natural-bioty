@@ -1,0 +1,276 @@
+{
+  "salon": {
+    "name": "Natural Bioty",
+    "tagline": "Beauté • Soin • Bien-être",
+    "slogan": "Révélez la beauté de vos cheveux",
+    "currency": "FCFA",
+    "phoneDisplay": "90 23 22 22",
+    "phoneTel": "+22390232222",
+    "whatsapp": "22390232222",
+    "address": "Faso Kanu, en face de Chérif Market, Bamako",
+    "booking": "Uniquement sur réservation",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Natural+Bioty+Faso+Kanu+Bamako"
+  },
+  "values": [
+    {
+      "title": "Produits naturels",
+      "text": "Des soins choisis pour respecter le cheveu et le cuir chevelu."
+    },
+    {
+      "title": "Soin personnalisé",
+      "text": "Chaque rituel s’adapte à vos cheveux, avec douceur et attention."
+    },
+    {
+      "title": "Beauté au naturel",
+      "text": "Un moment de bien-être pour retrouver confiance et légèreté."
+    }
+  ],
+  "categories": [
+    {
+      "id": "soins",
+      "name": "Soins",
+      "eyebrow": "Adultes",
+      "title": "Rituels capillaires",
+      "intro": "Des routines complètes pour hydrater, démêler et sublimer les cheveux naturels.",
+      "items": [
+        {
+          "id": "rituel-oasis",
+          "name": "Rituel de l’Oasis",
+          "kicker": "Soin complet",
+          "summary": "Un soin complet pour nettoyer, hydrater et protéger les pointes.",
+          "includes": [
+            "Shampoing",
+            "Soin profond",
+            "Massage",
+            "Démêlage",
+            "Hydratation",
+            "Soin des pointes"
+          ],
+          "priceLabel": "12 000 FCFA"
+        },
+        {
+          "id": "secrets-terjit",
+          "name": "Secrets de Terjit",
+          "kicker": "Routine soin profond",
+          "summary": "Pensé pour les nattes, tresses larges ou twists larges.",
+          "includes": [
+            "Shampoing",
+            "Soin profond",
+            "Massage du cuir chevelu",
+            "Démêlage",
+            "Hydratation",
+            "Nattes, tresses larges ou twists larges"
+          ],
+          "priceLabel": "15 000 FCFA"
+        },
+        {
+          "id": "tresors-sahel",
+          "name": "Trésors du Sahel",
+          "kicker": "Routine complète",
+          "summary": "La routine complète, suivie d’une coiffure.",
+          "includes": [
+            "Shampoing",
+            "Soin profond",
+            "Massage du cuir chevelu",
+            "Démêlage",
+            "Hydratation",
+            "Soin des pointes",
+            "Coiffure"
+          ],
+          "priceLabel": "20 000 FCFA"
+        },
+        {
+          "id": "reine-chinguetti",
+          "name": "Reine de Chinguetti",
+          "kicker": "Routine complète + coiffure au choix",
+          "summary": "Le rituel le plus complet, avec pré-poo et coiffure au choix.",
+          "includes": [
+            "Soin du cuir chevelu",
+            "Pré-poo",
+            "Shampoing",
+            "Soin profond",
+            "Massage du cuir chevelu",
+            "Démêlage",
+            "Hydratation",
+            "Soin des pointes",
+            "Coiffure au choix"
+          ],
+          "priceLabel": "25 000 FCFA",
+          "featured": true
+        },
+        {
+          "id": "shampoing-simple",
+          "name": "Shampoing simple",
+          "kicker": "Essentiel",
+          "summary": "Nettoyage en douceur du cuir chevelu et des cheveux.",
+          "includes": [
+            "Nettoyage en douceur du cuir chevelu",
+            "Nettoyage des cheveux"
+          ],
+          "priceLabel": "5 000 FCFA"
+        },
+        {
+          "id": "coloration",
+          "name": "Coloration",
+          "kicker": "À partir de",
+          "summary": "Coloration adaptée à vos envies et à vos cheveux.",
+          "includes": [
+            "Coloration adaptée à vos envies et à vos cheveux"
+          ],
+          "priceLabel": "À partir de 10 000 FCFA"
+        }
+      ]
+    },
+    {
+      "id": "enfants",
+      "name": "Enfants",
+      "eyebrow": "Enfants",
+      "title": "Soins tout doux",
+      "intro": "Des rituels pensés pour les plus jeunes, avec un démêlage en douceur.",
+      "items": [
+        {
+          "id": "doux-vent-azur",
+          "name": "Doux Vent d’Azur",
+          "kicker": "Enfant",
+          "summary": "Un soin délicat pour laver, démêler et hydrater.",
+          "includes": [
+            "Shampoing",
+            "Après-shampoing",
+            "Massage du cuir chevelu",
+            "Démêlage en douceur",
+            "Hydratation"
+          ],
+          "priceLabel": "4 000 FCFA"
+        },
+        {
+          "id": "eclat-saphir",
+          "name": "Éclat de Saphir",
+          "kicker": "Enfant",
+          "summary": "Le soin enfant, suivi de tresses au choix.",
+          "includes": [
+            "Shampoing",
+            "Après-shampoing",
+            "Massage du cuir chevelu",
+            "Démêlage en douceur",
+            "Hydratation",
+            "Tresses enfant au choix"
+          ],
+          "priceLabel": "7 000 à 10 000 FCFA",
+          "note": "Selon la coiffure choisie"
+        }
+      ]
+    },
+    {
+      "id": "onglerie",
+      "name": "Onglerie",
+      "eyebrow": "Mains & pieds",
+      "title": "Pédicure & manucure",
+      "intro": "Un soin complet pour des mains et des pieds soignés.",
+      "items": [
+        {
+          "id": "pedicure-manucure",
+          "name": "Pédicure & Manucure",
+          "kicker": "Soin complet",
+          "summary": "Soin complet des mains et des pieds.",
+          "includes": [
+            "Limage",
+            "Soin des cuticules",
+            "Gommage",
+            "Hydratation",
+            "Massage"
+          ],
+          "priceLabel": "10 000 FCFA"
+        }
+      ]
+    },
+    {
+      "id": "locks",
+      "name": "Locks",
+      "eyebrow": "Prestations locks",
+      "title": "Dread, sister locks, twists",
+      "intro": "Soins dédiés aux dread, sister locks, micro locks, locks et twists.",
+      "tags": ["Dread", "Sister Locks", "Micro Locks", "Locks", "Twists"],
+      "items": [
+        {
+          "id": "hydratation-express",
+          "name": "Hydratation Express Locks",
+          "kicker": "01",
+          "summary": "Un rafraîchissement rapide pour des locks légères.",
+          "includes": [
+            "Nettoyage léger du cuir chevelu",
+            "Brume hydratante",
+            "Massage relaxant"
+          ],
+          "priceLabel": "5 000 FCFA"
+        },
+        {
+          "id": "soin-hydratant-profond",
+          "name": "Soin hydratant profond Locks",
+          "kicker": "02",
+          "summary": "Un soin plus enveloppant, avec vapeur et massage.",
+          "includes": [
+            "Shampoing sans résidus",
+            "Bain de vapeur capillaire",
+            "Soin hydratant",
+            "Massage du cuir chevelu"
+          ],
+          "priceLabel": "10 000 FCFA"
+        },
+        {
+          "id": "detox-locks",
+          "name": "Détox Locks",
+          "kicker": "03",
+          "summary": "Pour éliminer les résidus et retrouver des locks propres.",
+          "includes": [
+            "Élimination des résidus accumulés",
+            "Shampoing clarifiant",
+            "Rinçage profond",
+            "Hydratation finale"
+          ],
+          "priceLabel": "10 000 à 15 000 FCFA",
+          "note": "Selon la longueur"
+        },
+        {
+          "id": "retwist-soin",
+          "name": "Retwist + Soin",
+          "kicker": "04",
+          "summary": "Reprise des racines, hydratation et finition simple.",
+          "includes": [
+            "Reprise des racines",
+            "Hydratation",
+            "Finition coiffage simple"
+          ],
+          "priceLabel": "15 000 à 20 000 FCFA"
+        },
+        {
+          "id": "soin-croissance",
+          "name": "Soin croissance Locks",
+          "kicker": "05",
+          "summary": "Un rituel ciblé pour stimuler le cuir chevelu.",
+          "includes": [
+            "Diagnostic du cuir chevelu",
+            "Gommage doux du cuir chevelu",
+            "Massage stimulant",
+            "Sérum pousse"
+          ],
+          "priceLabel": "12 000 FCFA"
+        },
+        {
+          "id": "pack-premium",
+          "name": "Pack Premium Locks",
+          "kicker": "06",
+          "summary": "Le parcours complet : détox, vapeur, hydratation, retwist et coiffage.",
+          "includes": [
+            "Détox",
+            "Bain vapeur",
+            "Hydratation profonde",
+            "Retwist",
+            "Coiffage"
+          ],
+          "priceLabel": "25 000 à 30 000 FCFA",
+          "featured": true
+        }
+      ]
+    }
+  ]
+}
