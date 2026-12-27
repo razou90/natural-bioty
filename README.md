@@ -17,7 +17,7 @@ Le QR de `qr.html` pointe automatiquement vers l’adresse du catalogue. Imprime
 - Prestations locks
 
 Réservation : **90 23 22 22**  
-Adresse : Faso Kanu, en face de Chérif Market, Bamako
+Adresse : Magnanbougou Corniche près de Twane, Bamako
 
 Catalogue développé par [SIDEX](https://www.sidex.mr).
 
