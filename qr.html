@@ -68,6 +68,8 @@
       font-size: 28px;
       color: var(--ink);
     }
+    .credit { margin-top: 16px; font-size: 12px; color: var(--muted); }
+    .credit a { color: var(--ink); text-decoration: none; }
     .print {
       margin-top: 18px;
       border: 0;
@@ -97,6 +99,7 @@
     <p class="phone">90 23 22 22</p>
     <p class="url" id="url"></p>
     <button class="print" type="button" onclick="window.print()">Imprimer le QR</button>
+    <p class="credit">Catalogue développé par <a href="https://www.sidex.mr" target="_blank" rel="noopener noreferrer">SIDEX</a></p>
   </div>
   <script src="js/qrcode.min.js"></script>
   <script>

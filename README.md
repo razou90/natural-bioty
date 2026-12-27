@@ -19,6 +19,8 @@ Le QR de `qr.html` pointe automatiquement vers l’adresse du catalogue. Imprime
 Réservation : **90 23 22 22**  
 Adresse : Faso Kanu, en face de Chérif Market, Bamako
 
+Catalogue développé par [SIDEX](https://www.sidex.mr).
+
 ## Fichiers
 
 - `index.html` : catalogue
